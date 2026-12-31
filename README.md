@@ -1,14 +1,16 @@
-<img src="./assets/night-train.webp" alt="City lights through a rain-streaked train window" width="100%">
-
-### Artem · Backend developer
-
 <picture>
-  <source media="(max-width: 760px)" srcset="./assets/skills-mobile.svg">
-  <img src="./assets/skills.svg" width="100%" alt="Skills: Python for backend services and automation, Rust for real-time audio, JavaScript for Chrome extensions, Git for version control, Linux for server administration, Proxmox for virtualization, Home Assistant for home automation and ESP32 for firmware.">
+  <source media="(max-width: 760px)" srcset="./assets/profile-mobile.svg">
+  <img src="./assets/profile.svg" width="100%" alt="Artem (@ahu1e) · Backend developer. Python for APIs, bots and automation. Rust for real-time audio processing and voice effects. JavaScript for Chrome extensions, Git for version control, Linux for server administration, Proxmox for virtualization, Home Assistant for automation and ESP32 for firmware.">
 </picture>
 
-### Featured project
+<a href="https://github.com/ahu1e/yunagi">
+  <picture>
+    <source media="(max-width: 760px)" srcset="./assets/yunagi-mobile.svg">
+    <img src="./assets/yunagi.svg" width="100%" alt="yunagi · A customizable new tab for Chrome. JavaScript and Manifest V3. Open repository.">
+  </picture>
+</a>
 
-**[yunagi](https://github.com/ahu1e/yunagi)** · JavaScript · [Latest release](https://github.com/ahu1e/yunagi/releases/latest)
-
-A Chrome extension with a customizable new tab page, layered wallpapers, and local search suggestions.
+<p align="center">
+  <a href="https://github.com/ahu1e/yunagi">Source code</a> &nbsp; · &nbsp;
+  <a href="https://github.com/ahu1e/yunagi/releases/latest">Latest release</a>
+</p>
