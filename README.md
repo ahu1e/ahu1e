@@ -4,10 +4,7 @@
 
 I build backend services and automation tools in Python and work on real-time audio processing in Rust.
 
-### Projects
-
-**[Ramus MCP](https://github.com/ahu1e/ramus-mcp)** · Java 21<br>
-MCP server for editing IDEF0 and DFD diagrams. It verifies each write and rejects edits based on outdated files.
+### Featured project
 
 **[yunagi](https://github.com/ahu1e/yunagi)** · JavaScript<br>
 Chrome extension with a customizable new tab page, layered wallpapers, and local search suggestions.
