@@ -2,13 +2,9 @@
 
 ### Artem · Backend developer
 
-I build backend services and automation tools in Python and work on real-time audio processing in Rust.
-
-### Skills & tools
-
 <picture>
-  <source media="(max-width: 640px)" srcset="./assets/skills-mobile.svg">
-  <img src="./assets/skills.svg" width="100%" alt="Python, Rust, JavaScript, Git, Linux, Proxmox, Home Assistant and ESP32">
+  <source media="(max-width: 760px)" srcset="./assets/skills-mobile.svg">
+  <img src="./assets/skills.svg" width="100%" alt="Skills: Python for backend services and automation, Rust for real-time audio, JavaScript for Chrome extensions, Git for version control, Linux for server administration, Proxmox for virtualization, Home Assistant for home automation and ESP32 for firmware.">
 </picture>
 
 ### Featured project
