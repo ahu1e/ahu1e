@@ -1,4 +1,4 @@
-<img src="./assets/signal.svg" alt="ahu1e" width="100%">
+<img src="./assets/night-train.webp" alt="Ночной город за окном поезда" width="100%">
 
 ### Я Артём
 
